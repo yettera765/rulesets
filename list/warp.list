@@ -10,9 +10,11 @@ DOMAIN-SUFFIX,acheterfollowersinstagram.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,advancediddetection.com
 DOMAIN-SUFFIX,agentclientprotocol.com
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,ant.dev
@@ -565,6 +567,7 @@ DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,liverail.com
 DOMAIN-SUFFIX,liverail.tv
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,lnkd.in
 DOMAIN-SUFFIX,lnstagram-help.com
@@ -661,6 +664,7 @@ DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -689,6 +693,7 @@ DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditstatus.com
 DOMAIN-SUFFIX,redkix.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,shopfacebook.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
@@ -739,6 +744,7 @@ DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,vk-analytics.ru
@@ -821,6 +827,8 @@ DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
