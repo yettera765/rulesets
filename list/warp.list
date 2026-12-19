@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bingviz.microsoftapp.net
 DOMAIN-SUFFIX,bizographics.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,bookstagram.com
 DOMAIN-SUFFIX,bsky.app
 DOMAIN-SUFFIX,bsky.network
@@ -451,6 +452,7 @@ DOMAIN-SUFFIX,fscebook.com
 DOMAIN-SUFFIX,fundraisingwithfacebook.com
 DOMAIN-SUFFIX,funnyfacebook.org
 DOMAIN-SUFFIX,futureofbusinesssurvey.org
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gacebook.com
 DOMAIN-SUFFIX,gameroom.com
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
@@ -573,6 +575,9 @@ DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,lnkd.in
 DOMAIN-SUFFIX,lnstagram-help.com
 DOMAIN-SUFFIX,login-account.net
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -665,6 +670,7 @@ DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
@@ -706,10 +712,13 @@ DOMAIN-SUFFIX,sportsfacebook.com
 DOMAIN-SUFFIX,sportstream.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,submarin.online
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,supportfacebook.com
 DOMAIN-SUFFIX,sushi.ski
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
 DOMAIN-SUFFIX,tellapart.com
@@ -746,8 +755,11 @@ DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,vine.co
