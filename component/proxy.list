@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,amazonaws.com
 DOMAIN-SUFFIX,backblaze.com
 DOMAIN-SUFFIX,cloudcone.com
+DOMAIN-SUFFIX,racknerd.com
 
 # torrent
 DOMAIN-SUFFIX,aither.cc
@@ -27,7 +28,6 @@ DOMAIN-SUFFIX,myanonamouse.net
 DOMAIN-SUFFIX,torrentleech.org
 DOMAIN-SUFFIX,tleechreload.org
 DOMAIN-SUFFIX,autobrr.com
-DOMAIN-SUFFIX,racknerd.com
 
 # watchlist
 DOMAIN-SUFFIX,trakt.tv
